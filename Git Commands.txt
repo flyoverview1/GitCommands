@@ -1,0 +1,13 @@
+First open Your folder in VSCODE and now Open a Joint Termminal Of Your Folder and then Type This Commands.
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+1. git init
+
+2. git add .
+3. git status
+
+4. git commit -m "flyoverview"
+5. git branch -M main
+6. git remote add origin https://github.com/flyoverview1/study.git(Chnage as per your Repository)
+7. git push -u origin main
